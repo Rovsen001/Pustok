@@ -1,0 +1,380 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ibrah\\source\\repos\\Pustok\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\admin\\views\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\admin\\views\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\pustok.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\pustok.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\views\\auth\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\views\\auth\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|c:\\users\\ibrah\\source\\repos\\pustok\\pustok\\migrations\\20260429135324_createddatabaseandproductstableandimagestableandbrandstablecreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C36D6FBB-EF30-DDF8-63D4-1FD05F1C4445}|Pustok\\Pustok.csproj|solutionrelative:pustok\\migrations\\20260429135324_createddatabaseandproductstableandimagestableandbrandstablecreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 435,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Admin\\Views\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Pustok\\Admin\\Views\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Admin\\Views\\Dashboard.cshtml",
+              "RelativeToolTip": "Pustok\\Admin\\Views\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-01T13:33:28.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Pustok\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Models\\Product.cs",
+              "RelativeToolTip": "Pustok\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:10:03.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Pustok\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Pustok\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-29T13:27:10.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pustok\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pustok\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-29T12:13:29.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pustok\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Pustok\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAALIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-29T12:10:14.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Models\\Brand.cs",
+              "RelativeDocumentMoniker": "Pustok\\Models\\Brand.cs",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Models\\Brand.cs",
+              "RelativeToolTip": "Pustok\\Models\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:46:52.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Pustok\\DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "Pustok\\DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:08:43.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Image.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Models\\Image.cs",
+              "RelativeDocumentMoniker": "Pustok\\Models\\Image.cs",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Models\\Image.cs",
+              "RelativeToolTip": "Pustok\\Models\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:36:28.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pustok.csproj",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Pustok.csproj",
+              "RelativeDocumentMoniker": "Pustok\\Pustok.csproj",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Pustok.csproj",
+              "RelativeToolTip": "Pustok\\Pustok.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-29T12:06:15.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260429135324_CreatedDatabaseAndProductsTableAndImagesTableAndBrandsTableCreated.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Migrations\\20260429135324_CreatedDatabaseAndProductsTableAndImagesTableAndBrandsTableCreated.cs",
+              "RelativeDocumentMoniker": "Pustok\\Migrations\\20260429135324_CreatedDatabaseAndProductsTableAndImagesTableAndBrandsTableCreated.cs",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Migrations\\20260429135324_CreatedDatabaseAndProductsTableAndImagesTableAndBrandsTableCreated.cs",
+              "RelativeToolTip": "Pustok\\Migrations\\20260429135324_CreatedDatabaseAndProductsTableAndImagesTableAndBrandsTableCreated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:53:24.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\appsettings.json",
+              "RelativeDocumentMoniker": "Pustok\\appsettings.json",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\appsettings.json",
+              "RelativeToolTip": "Pustok\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-29T13:41:07.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Program.cs",
+              "RelativeDocumentMoniker": "Pustok\\Program.cs",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Program.cs",
+              "RelativeToolTip": "Pustok\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:06:06.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Pustok\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Pustok\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:07:50.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Pustok\\Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "Pustok\\Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:09:13.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Pustok\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Pustok\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:08:55.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "Pustok\\Controllers\\BlogController.cs",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "Pustok\\Controllers\\BlogController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:09:19.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Pustok\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Pustok\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:08:37.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\Blog\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pustok\\Views\\Blog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\Blog\\Index.cshtml",
+              "RelativeToolTip": "Pustok\\Views\\Blog\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-29T12:40:41.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\Auth\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pustok\\Views\\Auth\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\Auth\\Index.cshtml",
+              "RelativeToolTip": "Pustok\\Views\\Auth\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-29T12:43:58.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pustok\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Pustok\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-29T12:22:45.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\Shop\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pustok\\Views\\Shop\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Views\\Shop\\Index.cshtml",
+              "RelativeToolTip": "Pustok\\Views\\Shop\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-29T12:38:13.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ShopController.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Controllers\\ShopController.cs",
+              "RelativeDocumentMoniker": "Pustok\\Controllers\\ShopController.cs",
+              "ToolTip": "C:\\Users\\ibrah\\source\\repos\\Pustok\\Pustok\\Controllers\\ShopController.cs",
+              "RelativeToolTip": "Pustok\\Controllers\\ShopController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:09:35.936Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
